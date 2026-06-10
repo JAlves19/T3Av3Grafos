@@ -128,7 +128,7 @@ Com V = n ≤ 500, E = m ≤ 1000 e k ≤ m, a solução é eficiente dentro dos
 
 ## Evidência de Accepted
 
-![Accepted](evidencias/Accepted.png)
+![Accepted](evidencia/Accepted.png)
 
 ---
 
